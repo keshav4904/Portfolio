@@ -86,9 +86,9 @@ article aside p{margin-top:10px}
 <h3>Tools I use</h3>Python · PyTorch · scikit-learn · SQL · n8n · Git</div></section>
 <section id="campus"><h2>Beyond the classroom</h2>
 <div class="activities">
-<div><small>Galgotias University · 2024–present</small><h3>Sponsorship Club</h3><p>As a senior member, I approach local businesses about sponsoring college events, write proposals and follow up with potential sponsors.</p></div>
-<div><small>Delhi NCR · College events</small><h3>Event coordination</h3><p>I coordinated schedules and on-site logistics for events with more than 200 participants. I kept volunteers, vendors and organisers up to date on timings and arrangements.</p></div>
-<div><small>Cadet · 2024–present</small><h3>National Cadet Corps</h3><p>As an NCC cadet, I’ve taken part in community outreach and awareness campaigns and completed training in leadership and teamwork.</p></div>
+<div><small>Galgotias University · 2024–present</small><h3>Sponsorship Club</h3><p>As a senior member, I connect our student team with local businesses, write sponsorship proposals and follow up with prospective partners. This work has helped me explain the value of campus events and build relationships outside the classroom.</p></div>
+<div><small>Delhi NCR · College events</small><h3>Event coordination</h3><p>I coordinated schedules and on-site logistics for college events with more than 200 participants across Delhi NCR. I kept organisers, volunteers and vendors aligned on timings and responsibilities so students could participate smoothly.</p></div>
+<div><small>Cadet · 2024–present</small><h3>National Cadet Corps</h3><p>As an NCC cadet, I’ve participated in community outreach and awareness campaigns and taken part in NCC fest activities. Meeting and working with students through these activities has strengthened my teamwork, discipline and confidence in speaking with a group.</p></div><div><small>Galgotias University · Student society</small><h3>Sustainable Society</h3><p>As a senior member, I’ve participated in social campaigns and engaged with students at campus gatherings. These experiences helped me communicate with peers, listen to different perspectives and contribute to community activities.</p></div>
 </div></section>
 <footer id="contact"><h2>Let’s work together<span>.</span></h2><p>I'm looking for AI engineering internships and graduate roles.</p><a href="mailto:keshavsingh4904@gmail.com">keshavsingh4904@gmail.com</a><hr><small>© Keshav Kumar</small><a href="#home">Back to top</a></footer></main>
 <dialog aria-labelledby="title"><button aria-label="Close" onclick="this.parentElement.close()">×</button><article></article></dialog><script>const canvas=document.querySelector('#terrain'),ctx=canvas.getContext('2d'),motion=document.querySelector('#motion'),{sin,cos,PI,exp}=Math;
@@ -322,7 +322,7 @@ function guide(records){
   let intent=classify(clean)
   if(/\b(clubs?|sponsorship|extra ?curriculars?|campus|ncc|cadet|events?|leadership|volunteering|activities)\b/.test(q)){
     previous=[];last='campus'
-    return result('Keshav is a senior member of Galgotias University’s Sponsorship Club, where he approaches businesses and writes proposals. He coordinated Delhi NCR events with over 200 participants and takes part in outreach and leadership training as an NCC cadet.',['campus'],['What has he built?','How can I contact him?'])
+    return result('Keshav is a senior member of the Sponsorship Club and Sustainable Society at Galgotias University. He connects with businesses about events, participates in social campaigns and engages with students at campus gatherings. He also coordinated Delhi NCR college events with more than 200 participants and took part in NCC fest and outreach activities.',['campus'],['What has he built?','How can I contact him?'])
   }
   if(/\b(generative ai|gen ?ai)\b/.test(q)&&!ids.length){
     previous=[3,0];last='work'
